@@ -1,12 +1,12 @@
 {
-  "version": 4,
+  "version": 5,
   "date": "2026-12-03",
-  "count": 2824,
-  "sha256": "681086948f3ff0f17dc2205a9376fb97eeb18daa832423da85b293e6b1e1eee6",
+  "count": 2825,
+  "sha256": "1a3c663622a79c009f79dd0fec9d6d52791a0c045d002308aed4d304da70d336",
   "file": "signatures.txt",
   "domains": {
-    "count": 315,
-    "sha256": "c84621999d9da9691ce26c5c1e8b8624c1e893ada17ce51faeccf80dcfd7f284",
+    "count": 329,
+    "sha256": "f09eaf4308d3153633568070c94649a30e22c9f8371c7655d9b2d8821807b31c",
     "file": "domains.txt"
   }
 }

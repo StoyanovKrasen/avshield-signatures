@@ -89,6 +89,8 @@ e4yq6-c2o-ihew-vd59s-02122026-aa.pages.dev Phishing
 emf-sodec.com Phishing
 eng-gemini-app.typedream.app Phishing
 eng-upholld-en.square.site Phishing
+ern-register.de Malware
+ern-system.de Malware
 ew-uniswap.vercel.app Phishing
 eydfk-gxs-9odw-gapv6-02122026-aa.pages.dev Phishing
 f7p4e-tsw-ev5q-8bcow-02122026-aa.pages.dev Phishing
@@ -103,8 +105,10 @@ g7inu-vou-r96q-i72y3-02122026-aa.pages.dev Phishing
 gentle-fire-e81c.njnfeeendivolka.workers.dev Phishing
 gentle-lily-30733e.netlify.app Phishing
 gieminiilogin.gitbook.io Phishing
+glonas.am Malware
 google-zpnoyy.onyxcaotings.com Phishing
 goxlr.live Malware
+growthpoint.co.tz Malware
 guptaatul8366.github.io Phishing
 gxo.sso-setup.com Phishing
 harsh31tkd.github.io Phishing
@@ -133,6 +137,7 @@ kekshibata.github.io Phishing
 kizavum.shop Malware
 knowledgeable-begin-108144.framer.app Phishing
 kolbaop.top Phishing
+kommunal-vergabe.de Malware
 krovane-biz-plendrix-trumvol.pages.dev Phishing
 ktn1ye2ky-bcbqjzi21y-10928486146-77gbiomkusg9-85g4zh3.pages.dev Phishing
 kuzmero-vemlavi-zorkelo.pages.dev Phishing
@@ -144,6 +149,8 @@ lgyio-n1f-hngv-urw19-02122026-aa.pages.dev Phishing
 ll4vxa0oo-qvikrqsik-03044207903-30lhxk9fmh-973731873835.pages.dev Phishing
 login-trezurio.square.site Phishing
 longshotrecomp.com Malware
+lvr-system.de Malware
+lvz-system.de Malware
 m.2258abc.com Phishing
 m.ifitrun.com Phishing
 m2zpf-o4p-wjr3-nd7jx-22-11-2026-aa.pages.dev Phishing
@@ -180,12 +187,14 @@ oifly-z9h-saov-p9u59-02122026-aa.pages.dev Phishing
 om-rgb-hub.github.io Phishing
 online-signin.github.io Phishing
 openanthropic.com Phishing
+orgfeeds.co.zw Malware
 ov.news-finanzen.de Phishing
 p6d6x-eqm-0mzw-3167t-02122026-aa.pages.dev Phishing
 paancakebunny.onrender.com Phishing
 parentlinkportal.com Phishing
 pembatalan-pinjaman-paylater.netlify.app Phishing
 periclesyoung.github.io Phishing
+phyan31ug63ubce.icu Malware
 pins-talks-towns-yes.trycloudflare.com Malware
 pixeldrain.com Malware
 plazbrundravix-xelmorquenthis-zunqelath-nexdral.pages.dev Phishing
@@ -206,6 +215,8 @@ quiet-tour-581448.framer.app Phishing
 r78nc-15g-i5x3-ddu3g-02122026-aa.pages.dev Phishing
 rbxaimbot.com Malware
 rebrand.ly Phishing
+refund-nts-hometax.wuaze.com Malware
+release-assets.githubusercontent.com Malware
 revalidation-ensign-35df.s2485106.workers.dev Phishing
 revalidation-escutcheon-8413.s2485106.workers.dev Phishing
 risa-2506.github.io Phishing
@@ -237,6 +248,7 @@ sp4ct-neltrax-biz8-zurem-kafon.pages.dev Phishing
 sp5ct12-lomkari-biz.pages.dev Phishing
 sp5ct12-vemkaro-biz-fwt.pages.dev Phishing
 spotify-music-dev.netlify.app Phishing
+ssh.priv-network.cc Malware
 sso-desktop-help.square.site Phishing
 sso-uphled-logn-en.square.site Phishing
 sso-uphold-cloud.square.site Phishing
@@ -265,6 +277,7 @@ trzr-login-uss.square.site Phishing
 tseringtamang1231.github.io Phishing
 ub2fw-49y-nnis-07urh-05-10-2026-aa.pages.dev Phishing
 undian-shopee265.blogspot.com Phishing
+unostroagesdeel.cc Malware
 uo35c-pb4-5106-fevt2-02122026-aa.pages.dev Phishing
 uu0ph-07j-9owh-kpzkd-02122026-aa.pages.dev Phishing
 uvongit.github.io Phishing
@@ -273,6 +286,7 @@ vaskvost-biz-flurmarn-skaneli.pages.dev Phishing
 vaskvund-biz-flanmarn-yulqesh.pages.dev Phishing
 velvety-kulfi-3a5e51.netlify.app Phishing
 vergabe-bund.de Malware
+vergabe-zentral.de Malware
 verify-verify-support.vercel.app Phishing
 vexmorplendralis-quazundolarium-brunxaventhorius-qeltrax.pages.dev Phishing
 vormita-rpx-fentela-c5x6hk43.pages.dev Phishing
