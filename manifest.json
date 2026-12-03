@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "date": "2026-12-04",
   "count": 3300,
   "sha256": "f31d7d788ed651e2dcddcbd8cd40f1cbcdf6fc8004df47f434185ed6bd099703",
@@ -8,6 +8,11 @@
     "count": 146487,
     "sha256": "a35329c747fe9f2b27bf2a890b975472efaf8ae1ad39d0fc867a53d1a62361cd",
     "file": "domains.txt"
+  },
+  "windows": {
+    "count": 20772,
+    "sha256": "2fb73c71e0a6ff44ccf120ed96e90f9aad65e818008240b94ca5f831566561b8",
+    "file": "signatures-win.txt"
   },
   "extra_domains": {
     "count": 108694,
