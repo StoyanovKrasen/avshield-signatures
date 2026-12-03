@@ -1,12 +1,18 @@
 {
-  "version": 6,
-  "date": "2026-12-03",
-  "count": 3188,
-  "sha256": "13e4bf8cfea44aa05da9e8618151e24b09656fe38e34110ce418389d73f0ee89",
+  "version": 7,
+  "date": "2026-12-04",
+  "count": 3300,
+  "sha256": "f31d7d788ed651e2dcddcbd8cd40f1cbcdf6fc8004df47f434185ed6bd099703",
   "file": "signatures.txt",
   "domains": {
-    "count": 146441,
-    "sha256": "a4cc90725848c2effea27071250926d38a30e8db90fc22654fc86d4e16a2d639",
+    "count": 146486,
+    "sha256": "7b0ec1f6ff858db34715f848266cb6a58b65a48fa23e194de7e22c908ba1af8c",
     "file": "domains.txt"
-  }
+  },
+  "extra_domains": {
+    "count": 45042,
+    "sha256": "79abcbb4405bebdfc61403fff92e6bf26bb924827d91011f63b4fd59026c6fb3",
+    "file": "domains-extra.txt"
+  },
+  "patches_from": 6
 }

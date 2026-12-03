@@ -3691,6 +3691,7 @@ aberucant.store Phishing
 abetiaerog.store Phishing
 abextrader.com Phishing
 abfoto.mom Phishing
+abgabenportal.de Malware
 abiaaffinity.com Phishing
 abib.ext5710418.pro Phishing
 abideaexchangedfr.firebaseapp.com Phishing
@@ -24518,12 +24519,14 @@ apivigi.com Phishing
 apk.yxyunxigu.casa Malware
 apkder.com Phishing
 apknewdownload.info Phishing
+apkstore-67.wwwcnc.workers.dev Malware
 apl-icl.apstorclameschuld.help Phishing
 aplanensna.store Phishing
 aplitaworld.com Phishing
 aplli.pl Phishing
 aplomosaldencia.com Phishing
 aplphnpl-1.pages.dev Phishing
+apmaintenance.co.za Malware
 apmt-rrommappvove.com Phishing
 apneatheraplay.com Phishing
 apocalypseoae.pro Phishing
@@ -26211,6 +26214,7 @@ atvizyon.com Phishing
 atvsafari.online Phishing
 atwiturono.click Phishing
 atyabalsheikh.store Phishing
+au-cdn.action1.com Malware-C2
 au-chan.shop Phishing
 au-start.club Phishing
 au-webmail-panel-online.netlify.app Phishing
@@ -27801,6 +27805,7 @@ bagnols.com.ar Phishing
 bagordeser.cyou Phishing
 bagpack.live Phishing
 bags-luggage-store.shop Phishing
+bagsrad.com Malware-C2
 bagwhisper.shop Phishing
 baharatmutfagi.com Phishing
 bahasay.africa Phishing
@@ -28545,6 +28550,7 @@ beamsupernew.top Phishing
 bean-jims-0023.pages.dev Phishing
 beanbunsym.store Phishing
 beanpulse.shop Phishing
+beansko.beansko.icu Malware
 bearimeasl.cyou Phishing
 bearingtraders.com Phishing
 bearmobiles.com Phishing
@@ -35394,6 +35400,7 @@ carryopistachio.pourovercoffeemaker.com Phishing
 carsrentaltoronto.com Phishing
 cart.zeeker9.com Malware-C2
 cartagoholdings.com Phishing
+cartastrap-api.lexigloraimnz.workers.dev Malware-C2
 cartdaily.shop Phishing
 carteira-de-pesca-2026-aula-app.vercel.app Phishing
 carteiraautomatica.com Phishing
@@ -37115,6 +37122,7 @@ chrohub.site Phishing
 chromaflask.shop Phishing
 chromeacti.firebaseapp.com Phishing
 chromeacti.web.app Phishing
+chromesex64.oss-cn-hongkong.aliyuncs.com Malware
 chromewebstoreus.wixstudio.com Phishing
 chronantim.cyou Phishing
 chroniclebay.blog Phishing
@@ -45668,6 +45676,7 @@ download.dorku.space Malware
 download.go-xlr.com Malware
 download.majorspypro.rip Phishing
 download.studio3marketing.site Phishing
+download.tg1101.com Malware
 download.trezor-suite.im Phishing
 download.trezosuite.to Phishing
 download2285.mediafire.com Malware
@@ -48301,6 +48310,7 @@ elvum.info Phishing
 elvuro.shop Phishing
 elvuron.click Phishing
 elvuroq.shop Phishing
+elwqelwqele.duckdns.org Malware
 elwyn-datamere.live Phishing
 elwyn-datamere.online Phishing
 elwyndatamere.com Phishing
@@ -49777,6 +49787,7 @@ etzg2l.webwave.dev Phishing
 eu-auchan.shop Phishing
 eu-ccc.sbs Phishing
 eu-ccconline.shop Phishing
+eu-cdn.action1.com Malware-C2
 eu-empik.shop Phishing
 eu-facebook.blogspot.com Phishing
 eu-homesell.shop Phishing
@@ -51973,6 +51984,7 @@ ffelz.com Phishing
 ffilmetc.com Phishing
 ffna19p-c02p.vercel.app Phishing
 ffrsnngy.shop Phishing
+ffs-downloads.pages.dev Malware
 ffsre-dpzou3ijaxzb.edgeone.dev Phishing
 ffvfvf.8ieu7ye.pics Phishing
 ffx3is.iriskindbehartiging.com Phishing
@@ -59700,6 +59712,7 @@ gggwp.top Phishing
 gghukuk.com Phishing
 ggipvpl7.aafikerinci.org Malware
 ggkhhfhhfhflhjdcxcvbthg-dpfmbose3uxq.edgeone.dev Phishing
+gglchrome.com.cn Malware
 gglobalbraxen.com Phishing
 gglobalumex.net Phishing
 ggoutletshoe.shop Phishing
@@ -60750,6 +60763,7 @@ google29.m4ntapaset.ink Phishing
 google32.m4ntapaset.ink Phishing
 googleadsegitim.com Phishing
 googleapis.co.com Phishing
+googleapk-16.wwwcnc.workers.dev Malware
 googleapps.lk Phishing
 googlecoin.net Phishing
 googlecontacts.email Phishing
@@ -60758,6 +60772,7 @@ googleeppay.com Phishing
 googleeptay.com Phishing
 googleepway.com Phishing
 googleinput.com Malware
+googleinv.pages.dev Malware
 googlel0gin.netlify.app Phishing
 googlelikenadav.com Phishing
 googlelogos.com Phishing
@@ -62566,6 +62581,7 @@ handstddandspreinterview.info Phishing
 handtohand.mom Phishing
 handyhand.eu.cc Phishing
 handymanbuilt.com Phishing
+handypay.app Malware-C2
 handzicardu.store Phishing
 hangdogmillionaire.com Phishing
 hangzhouds.com Phishing
@@ -63566,6 +63582,7 @@ hgdstrujutk.cyou Phishing
 hgfhfghfghgfhfghfgryyterer.site Phishing
 hgfibras.com Malware
 hgfsrxvo.shop Phishing
+hgftuhfugefrkypkpadj.supabase.co Malware-C2
 hgfundrelix.com Phishing
 hggdd00993.square.site Phishing
 hggemstitchers.info Phishing
@@ -63930,6 +63947,7 @@ hollandaloptavsan.com Phishing
 hollandcommunitytheater.com Phishing
 hollebrandse.com Phishing
 hollingsworth-kelley.com Malware
+hollingsworthkelley.com Malware
 hollingworld.firebaseapp.com Phishing
 hollingworld.web.app Phishing
 hollister-pl.pl Phishing
@@ -68846,6 +68864,7 @@ iptv-rocket-pro.pages.dev Phishing
 iptv-rocket.pro Phishing
 ipumu.earthgreen.com.co Phishing
 ipv6.back2backinstall.co.nz Phishing
+ipv6.lishu.lol Malware-C2
 ipv6.pb3.duckdns.org Phishing
 ipva-seefaz-2023-sp.blogspot.com Phishing
 ipvnewbillscurenewappaergiaerogvakrmob.cddo.cc Phishing
@@ -71342,6 +71361,7 @@ kanso.app Phishing
 kanterivib.cyou Phishing
 kantrexswap-end.shop Phishing
 kanyuigdpecg.top Phishing
+kanzleikotz.de Malware
 kanzlermark.net Phishing
 kaoblitouch.site Phishing
 kaokaedswepaoelawe.site Phishing
@@ -76659,6 +76679,7 @@ liseurivet.store Phishing
 liseva.shop Phishing
 lish.li Phishing
 lishpaten.store Phishing
+lishu.lol Malware-C2
 lisierefodenca.com Phishing
 lisierefodenca.digital Phishing
 lisierefondenca.net Phishing
@@ -79256,6 +79277,7 @@ magyarorszagbit-value.com Phishing
 magyarorszagmarkdextrade.com Phishing
 magyarorszagtoken-app.com Phishing
 magyynificoes.info Phishing
+maha-parivahan.duckdns.org Malware
 mahalada.com Phishing
 mahdiagoni.autos Phishing
 mahendrachemicals.com Phishing
@@ -81994,6 +82016,7 @@ mmobxwlple.web.app Phishing
 mmoejd.odcinek86.forum Phishing
 mmoejd.zakladka15.quest Phishing
 mmordr.weebly.com Phishing
+mmpariivhan-m.duckdns.org Malware
 mmskksjjjxnts.firebaseapp.com Phishing
 mmskksjjjxnts.web.app Phishing
 mmsr.y4k8n6s.pics Phishing
@@ -82023,6 +82046,7 @@ mnsdkbb.eu.cc Phishing
 mnsdkcc.eu.cc Phishing
 mnuhjj.weebly.com Phishing
 mnxgod.bredicambodia.com Phishing
+mnxww0id.free.tryportwarp.cc Malware-C2
 mo.banteng238.com Malware-C2
 moa-444.pages.dev Phishing
 moaning-harlequin-0xavh361-dpzhbe8jpk9a.edgeone.dev Phishing
@@ -82765,6 +82789,9 @@ moznyskarbiton.com Phishing
 moznyskarbiton.net Phishing
 moznyskarbitonai.com Phishing
 mp.kurierp0lska.click Phishing
+mpariseva-govt.duckdns.org Malware
+mparivahaanchallan02.duckdns.org Malware
+mparivahaann08.duckdns.org Malware
 mparivahan.de5.net Malware
 mparivahan.egovt.link Malware
 mparivahan.jo3.org Malware
@@ -83006,6 +83033,7 @@ mundodecanjes.click Phishing
 mundorendivo.space Phishing
 munelia.shop Phishing
 munen.epizy.com Malware
+muniebiz.com Malware
 munigaute.cam Phishing
 munk-rendiskar.info Phishing
 munterheidprime.com Phishing
@@ -85720,6 +85748,7 @@ nextgenerationdigest.com Phishing
 nextgenerationportal.com Phishing
 nextgeninsightreport.com Phishing
 nextgenkapital.com Phishing
+nextgenmparivahaninf.co Malware
 nextgenstocks-ai.com Phishing
 nextgentrade.click Phishing
 nextgentrade.digital Phishing
@@ -86460,6 +86489,7 @@ nollnhomologous.info Phishing
 nolmar-capitalvex.live Phishing
 nolmarcapitalvex.com Phishing
 nolquavi.shop Phishing
+nomad-streetfood.ch Malware
 nomad-vestbrook.net Phishing
 nomadbijoux.net Phishing
 nomadbitgrove.store Phishing
@@ -93689,6 +93719,7 @@ opportrinity.net Phishing
 opportunitiesforgambians.org Phishing
 opportunitybank.at Phishing
 opportunitybank.gr.com Phishing
+opportunitybymf.com Malware-C2
 opposco.cfd Phishing
 opposing-joining-scorch.ngrok-free.dev Phishing
 oppositionmona.net Phishing
@@ -104143,6 +104174,7 @@ pub-8fc593afb1994cf4b47074940639d1e7.r2.dev Phishing
 pub-8fc62ea1c8c14e3aab5c5986f7463d1a.r2.dev Phishing
 pub-8fe24f0c288b466fa75342e83f568447.r2.dev Phishing
 pub-90e53420fa7142a88ecbed70c1de7225.r2.dev Phishing
+pub-9156483da38d45109355f96a7ae12cc1.r2.dev Malware-C2
 pub-91e8d15d85dc495bb285f75e4701f334.r2.dev Phishing
 pub-9204f20e06e047fc844db30aa53e5d5c.r2.dev Phishing
 pub-922ab159fd2c4adfa24c7bca3bbdcd2e.r2.dev Phishing
@@ -110715,6 +110747,7 @@ royal-kapithorne.live Phishing
 royal-phoenix-3jlny.luckymoney2026.workers.dev Phishing
 royal-silence-9f6b.lonnyshanny605ohs1.workers.dev Phishing
 royal-sparforge.live Phishing
+royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev Malware-C2
 royal558.casino Malware
 royal888trade.com Phishing
 royalarcadiagames.com Phishing
@@ -111948,6 +111981,7 @@ sandbrook.shop Phishing
 sandcoregallery.bond Phishing
 sandeeppk03.github.io Phishing
 sandhill.shop Phishing
+sandiegopartybusrentals.com Malware-C2
 sandor-friderikusz.net Phishing
 sandovot1ngeth.net Phishing
 sandquay.net Phishing
@@ -112988,6 +113022,8 @@ seannaesvoice.com Phishing
 seansorg.live Phishing
 seaplusstabl.shop Phishing
 seapurelab.digital Phishing
+sear-baustoffe.de Malware
+sear-metall.de Malware
 sear-recycling.de Malware
 sear-stahl.de Malware
 search-e.com Phishing
@@ -116434,6 +116470,7 @@ smatshopping.com Malware
 smavenpro.com Phishing
 smawd2qb.gennaraeswings.org.uk Malware
 smb-serkvr19.shop Phishing
+smb.banteng79.com Malware-C2
 smbac-japanlogincheck.index0001.guldsmycken24.com Phishing
 smbac-japanlogincheck.index0001.hanruitech.com Phishing
 smbac-japanlogincheck.index0001.hyggethreads.com Phishing
@@ -120093,6 +120130,7 @@ strenuninn.online Phishing
 strenware.site Phishing
 streplix.blog Phishing
 streproto.site Phishing
+stresser.pw Malware-C2
 strestorun.com Phishing
 stretaeop.cyou Phishing
 stretctthiestdukkah.info Phishing
@@ -132304,6 +132342,7 @@ us-atomicwallet.com Phishing
 us-bitpey.wixstudio.com Phishing
 us-bitunixx.wixstudio.com Phishing
 us-bovvada.wixstudio.com Phishing
+us-cdn.action1.com Malware-C2
 us-changelly.com.co Phishing
 us-changellyy.wixstudio.com Phishing
 us-cryptto.wixstudio.com Phishing
@@ -132701,6 +132740,7 @@ v2k7nx.lat Phishing
 v2kb7n.icu Phishing
 v2m7fk.lat Phishing
 v2mz7qx.qpon Phishing
+v2rabhrpc.oss-ap-southeast-1.aliyuncs.com Malware
 v2rh8n.oceanplining.com Phishing
 v3-atomicwallet.at Phishing
 v3-sushi.org Phishing
@@ -134731,6 +134771,7 @@ vhryjkhredyetstadt.net Phishing
 vhsvb1.socialbooster.pl Phishing
 vhydrblox.site Phishing
 vi9d11.filmmatchmakers.com Phishing
+viabogados.com Malware-C2
 viacredi.ailos.hallo.app Phishing
 viaelcanaldecelaya.tv Phishing
 viagogo.gr.com Phishing
@@ -139975,7 +140016,9 @@ wegielpellet.pl Phishing
 wegrthnjtgr.sbs Phishing
 wegyegweusdjweii.site Phishing
 wehejidevdasteamwor4e0d1.myclickfunnels.com Phishing
+wehrbedarf.de Malware
 wehrinno.com Phishing
+wehrvergabe.de Malware
 weiadoweiwroidosfikdsow.site Phishing
 weiferngchina.com Phishing
 weigeg.info Phishing
@@ -140525,6 +140568,7 @@ whisperlakepoint.digital Phishing
 whisperquantumden.digital Phishing
 whisperquartzforge.info Phishing
 whisppostd.store Phishing
+whispragency.com Malware
 whitden.com Phishing
 white-ar.com Phishing
 whitecoatmarketing.online Phishing
@@ -140714,6 +140758,7 @@ wilvadero.shop Phishing
 wimegeunlei.click Phishing
 wimepa.top Phishing
 win-line.net Phishing
+winbitbrowser.com Malware
 winda-expert-poznan.base44.app Phishing
 winda-poznan-pro.base44.app Phishing
 windbagvarusgges.info Phishing
