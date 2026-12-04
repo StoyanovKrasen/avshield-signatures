@@ -63439,6 +63439,7 @@ harvionpelavor.com Phishing
 harvique.com Phishing
 harvis.page Phishing
 harxqv.widaxl.pl Phishing
+haryana.coe-iot.com Malware
 hasanaliilter.com Phishing
 hasartespit.online Phishing
 hasartespit.org Phishing
@@ -70843,6 +70844,7 @@ jilokdesd.biz Phishing
 jilokdesd.pics Phishing
 jilveta.store Phishing
 jimatla.com Phishing
+jimmjatrial.screenconnect.com Malware
 jimufee.com Phishing
 jimzochiro.online Phishing
 jinadoma23.eu.cc Phishing
@@ -86904,6 +86906,7 @@ nh7h6r.kimnickless.com Phishing
 nhacai247.com Malware
 nhanphubao.store Phishing
 nhantubtr.github.io Phishing
+nhfchurch.screenconnect.com Malware
 nhfrjs.renwenshuyuan.com Phishing
 nhfyxyk.com Phishing
 nhh4sua.eu.cc Phishing
@@ -88887,6 +88890,7 @@ o-lixhwez2.km2cva.top Phishing
 o-ol2ixmod-ravi5.at9jyn.qpon Phishing
 o-ooyx94mh-web.u8whbz.casa Phishing
 o.babahhoki.com Malware-C2
+o.bapakjp.org Malware-C2
 o.jsv88.org Malware-C2
 o03045902.shop Phishing
 o0cabu.ws-stoore.com Phishing
