@@ -1,17 +1,17 @@
 {
-  "version": 15,
+  "version": 16,
   "date": "2026-12-05",
   "count": 3316,
   "sha256": "4c14b5cc02a23c695d486ac4f2da164fd052a5d88abb534bc7943327fcb1c7ca",
   "file": "signatures.txt",
   "domains": {
-    "count": 152197,
-    "sha256": "a0dca89fd0a5bb8693874a4aef7f466016e8d02b6074a8a1f41a14fb77e6f89b",
+    "count": 153064,
+    "sha256": "563edbc52b1c3748a60a1802f5a8286897d5a3d089e8a28ded7da66c52ba968d",
     "file": "domains.txt"
   },
   "windows": {
-    "count": 1,
-    "sha256": "e9365e2b340d655ffacfa1fc70beeed4392c50815d4b40b9bd23f3100da5dd65",
+    "count": 8,
+    "sha256": "03e4ec729bc1c0b1c8e614865c3f845b017cc625b605dd36cf0334c15c32bb97",
     "file": "signatures-win.txt"
   },
   "windows_base": {
@@ -28,7 +28,7 @@
     "date": "2026-12-05"
   },
   "windows_model": {
-    "sha256": "21c9c3e5bea0927a7caaf048736975eab6387bbc151d86a698a34bcbd20c2056",
+    "sha256": "9105bbd4f4ce54577c26e1906aec0304873153a8af7d280ea617521edddee88e",
     "file": "model-win.avml",
     "date": "2026-12-05"
   },
