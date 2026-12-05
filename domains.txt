@@ -84,6 +84,7 @@
 047589294903.cfd Phishing
 049lfm2s8rezerwacja.top Phishing
 0512yd.com Phishing
+0512yodprokla.com Malware-C2
 0523988231-2.beer Phishing
 052b71bb.vcstrading.com Phishing
 0534w.com Phishing
@@ -2781,6 +2782,7 @@
 79power.com Phishing
 7anmz-f6b-xf1w-abt9r-04122026-hh.pages.dev Phishing
 7b6q.oftesid.lat Phishing
+7bj7bbzh.dralanmacdonald.com Malware
 7brw.r4lwdy.qpon Phishing
 7c39da38.kindernaehschule.com Phishing
 7c78322d.vcstrucks.be Phishing
@@ -43943,6 +43945,7 @@ denewpolstlewx.firebaseapp.com Phishing
 denewpolstlewx.web.app Phishing
 dengedeyiz.com Phishing
 denglan360.com Phishing
+denholme.org Malware
 deni-sk8.mom Malware-C2
 denimcocobolo.shop Phishing
 denimtears.pl Phishing
@@ -47554,6 +47557,7 @@ drakensfundex.org Phishing
 drakeyna.com Phishing
 drakso.shop Phishing
 drakuno.shop Phishing
+dralanmacdonald.com Malware
 dralexioni-fr.live Phishing
 dralexionitrade.de Phishing
 dralix-receita.org Phishing
@@ -72682,6 +72686,7 @@ jnvkelcdsmzz.com Phishing
 jnxinnong.com Phishing
 jnxz.x7zzpn.cfd Phishing
 jo-ij.net Phishing
+jo0nl06v.denholme.org Malware
 jo16fdjiid.sbs Phishing
 joalpeniternational.com Phishing
 joanclimie.shop Phishing
@@ -106760,6 +106765,7 @@ projetopepe.com Phishing
 projetosufam.com.br Phishing
 prokade.pl Phishing
 prokhordhonayito.store Phishing
+prokla0512yod.com Malware-C2
 proklayod1111.com Malware-C2
 proklyod0212.com Malware-C2
 proklyod2511.com Malware-C2
